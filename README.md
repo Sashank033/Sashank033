@@ -13,7 +13,7 @@
 
 ---
 
-I build full-stack web applications that actually ship — from responsive React UIs to Node.js APIs, PostgreSQL databases, AWS infrastructure, and AI-powered features using OpenAI.
+I build full stack web applications that actually ship from responsive React UIs to Node.js APIs, PostgreSQL databases, AWS infrastructure, and AI-powered features using OpenAI.
 
 **3+ years of production experience.** MS in Computer Science (University of South Florida, 2025). Currently building at Thaddeus Resource Center.
 
@@ -34,10 +34,10 @@ I care about clean architecture, reusable components, and code the next develope
 ### 🤖 ApplyWise AI — Full-Stack AI Job Tracker & ATS Analyzer
 > **Stack:** Next.js · TypeScript · PostgreSQL · Prisma · OpenAI API · AWS S3 · Jest/RTL
 
-An end-to-end AI-powered job application tracker. Upload your resume, paste a job description, and get a full ATS compatibility score with skill gap analysis — no guesswork.
+An end to end AI-powered job application tracker. Upload your resume, paste a job description, and get a full ATS compatibility score with skill gap analysis, no guesswork.
 
-- ATS analyzer using OpenAI API with local fallback — surfaces **15+ skill gaps** per JD
-- Resume upload with PDF parsing, S3/local fallback storage, and user-scoped access
+- ATS analyzer using OpenAI API with local fallback,  surfaces **15+ skill gaps** per JD
+- Resume upload with PDF parsing, S3/local fallback storage, and user scoped access
 - Analytics dashboard: status tracking, response rates, ATS scores, keyword match heatmap
 - Prisma/PostgreSQL schema spanning **6+ core entities** (users, resumes, jobs, analyses, keywords, logs)
 - **100 passing tests across 11 suites** (Jest + React Testing Library)
@@ -62,7 +62,7 @@ A production-grade AI chatbot platform with real-time conversations, full auth, 
 ### 📦 Inventory Management Dashboard
 > **Stack:** React · regression.js · CSV/PDF Export · React Hooks
 
-Stock tracking dashboard with run-out forecasting, automated alerts, and export-ready reporting.
+Stock tracking dashboard with run out forecasting, automated alerts, and export-ready reporting.
 
 - Run-out forecasting via regression analysis → **60% reduction** in manual tracking time
 - Low-stock alerts + CSV/PDF exports for operational visibility
